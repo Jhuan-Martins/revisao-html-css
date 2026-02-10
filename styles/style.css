@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bebas+Neue&family=Lobster&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+.archivo-black-regular {
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.bebas-neue-regular {
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+}
+
+.topo{
+    max-width: 100%;
+    text-align: center;
+}
+.topo h1{
+    font-family: "Bebas Neue", sans-serif;
+    color:cadetblue;
+    line-height: 0.8;
+}
+.topo p{
+    line-height: 0.3;
+}
+.corpo{
+    margin: 10px;
+    padding: 10px;
+    display: flex;
+    flex-flow: row wrap ;
+    justify-content: center;
+}
+.detalhes{
+    width: 250px;
+    height: 45  0px;
+    margin: 10px 150px 10px 20px;
+    text-align: left;
+}
+.sobre{
+    width: 250px;
+    height: 450px;
+    margin: 10px;
+    text-align: left;
+}
+.botao{
+    margin: 10px 0px 0px 0px;
+    padding: 15px 20px 15px 20px;
+    border: solid #FF4805 3px;
+    border-radius: 30px;
+    text-align: center;
+    margin-top: 80px;
+}
+.ola{
+    width: 250px;
+    height: 450px;
+    color: white;
+    background-color: #FF4805;
+    padding-top: 120px;
+    margin: 10px 20px 10px 150px;
+    text-align: center;
+}
+.rodape{
+    background-color: black;
+    height: 150px;
+    color: white;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: end;
+}
+.texto_rodape{
+    text-align: center;
+    padding: 10px 30% 10px 30%;
+}
