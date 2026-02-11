@@ -38,7 +38,7 @@ body{
 }
 .detalhes{
     width: 250px;
-    height: 45  0px;
+    height: 45 0px;
     margin: 10px 150px 10px 20px;
     text-align: left;
 }
@@ -55,16 +55,37 @@ body{
     border-radius: 30px;
     text-align: center;
     margin-top: 80px;
+    text-decoration: none;
 }
 .ola{
     width: 250px;
     height: 450px;
     color: white;
     background-color: #FF4805;
-    padding-top: 120px;
     margin: 10px 20px 10px 150px;
+    padding: 0px 15px 30px 15px;
     text-align: center;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    gap: 10px;
 }
+.ola p{
+    margin-top: -30px;
+}
+.ola h2{
+    margin-top: -30px;
+}
+
+.imagem{
+    height: 190px;
+    width: 190px;
+    border-radius: 100%;
+    background-image: url(../images/mulher-no-computador.avif);
+    background-size: cover;
+    margin-top: -70px;
+}
+
 .rodape{
     background-color: black;
     height: 150px;
